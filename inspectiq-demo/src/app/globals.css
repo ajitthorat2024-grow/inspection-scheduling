@@ -1,0 +1,138 @@
+@import "tailwindcss";
+
+:root {
+  --canvas: #F4F6F8;
+  --surface: #FFFFFF;
+  --surface-subtle: #F8FAFC;
+  --surface-selected: #EAF3FC;
+  --border: #D8DEE6;
+  --border-strong: #B8C2CE;
+  --text-primary: #17212B;
+  --text-secondary: #526170;
+  --text-muted: #748292;
+  --nav-bg: #14283D;
+  --nav-hover: #1D3852;
+  --nav-selected: #24557D;
+  --primary: #1769AA;
+  --primary-hover: #12578F;
+  --primary-pressed: #0E4674;
+  --focus: #66A9DC;
+  --info-bg: #E9F3FB;
+  --info-text: #155B8F;
+  --success: #287A4D;
+  --success-bg: #EAF5EF;
+  --warning: #9A6400;
+  --warning-bg: #FFF4D8;
+  --danger: #B4232C;
+  --danger-bg: #FCEBED;
+  --neutral-bg: #EEF1F4;
+  --route-before: #8A98A8;
+  --route-after: #1769AA;
+  --map-land: #EEF2F4;
+  --map-road: #FFFFFF;
+  --map-boundary: #B9C5D1;
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-surface-subtle: var(--surface-subtle);
+  --color-surface-selected: var(--surface-selected);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+  --color-nav-bg: var(--nav-bg);
+  --color-nav-hover: var(--nav-hover);
+  --color-nav-selected: var(--nav-selected);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-pressed: var(--primary-pressed);
+  --color-focus: var(--focus);
+  --color-info-bg: var(--info-bg);
+  --color-info-text: var(--info-text);
+  --color-success: var(--success);
+  --color-success-bg: var(--success-bg);
+  --color-warning: var(--warning);
+  --color-warning-bg: var(--warning-bg);
+  --color-danger: var(--danger);
+  --color-danger-bg: var(--danger-bg);
+  --color-neutral-bg: var(--neutral-bg);
+  --color-route-before: var(--route-before);
+  --color-route-after: var(--route-after);
+  --color-map-land: var(--map-land);
+  --color-map-road: var(--map-road);
+  --color-map-boundary: var(--map-boundary);
+
+  --font-sans: var(--font-inter), Arial, sans-serif;
+
+  --shadow-card: 0 1px 2px rgba(20, 40, 61, 0.06);
+  --shadow-overlay: 0 12px 32px rgba(20, 40, 61, 0.18);
+  --radius-overlay: 10px;
+}
+
+body {
+  background-color: var(--canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+}
+
+/*
+ * UX_SPECIFICATION.md §3.2 typography scale: each style is a fixed bundle of
+ * size + line-height + weight. Two weights (650, 550) have no standard Tailwind
+ * name, so these are plain utility classes rather than Tailwind theme keys.
+ */
+@layer utilities {
+  .text-display-number {
+    font-size: 32px;
+    line-height: 38px;
+    font-weight: 650;
+  }
+  .text-page-title {
+    font-size: 26px;
+    line-height: 34px;
+    font-weight: 650;
+  }
+  .text-panel-title {
+    font-size: 18px;
+    line-height: 26px;
+    font-weight: 650;
+  }
+  .text-section-title {
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 650;
+  }
+  .text-body {
+    font-size: 14px;
+    line-height: 21px;
+    font-weight: 400;
+  }
+  .text-body-strong {
+    font-size: 14px;
+    line-height: 21px;
+    font-weight: 600;
+  }
+  .text-table-cell {
+    font-size: 13px;
+    line-height: 18px;
+    font-weight: 400;
+  }
+  .text-table-header {
+    font-size: 12px;
+    line-height: 16px;
+    font-weight: 650;
+    letter-spacing: 0.02em;
+  }
+  .text-label {
+    font-size: 12px;
+    line-height: 16px;
+    font-weight: 550;
+  }
+  .text-metadata {
+    font-size: 11px;
+    line-height: 16px;
+    font-weight: 500;
+  }
+}

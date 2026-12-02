@@ -1,0 +1,10 @@
+# env files — real secrets (Cosmos DB key, Graph client secret), never commit
+.env
+.env.*
+
+# personal Claude Code settings overrides — not shared with the team
+.claude/settings.local.json
+
+# Client source files (inspection workbook with inspector names and site
+# addresses, assignment-logic script). Kept local; not committed.
+/data/
